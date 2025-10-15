@@ -1,0 +1,55 @@
+Today todo list
+1) fieldset
+2) legend
+3) textarea
+4) image link
+5) button
+7) horizontal rule
+
+6) semantic element
+<article>
+<aside>
+<details>
+<figcaption>
+<figure>
+<footer>
+<header>
+<main>
+<mark>
+<nav>
+<section>
+<summary>
+<time>
+
+/////Here are the block-level elements in HTML://///
+<address><article><aside><blockquote><canvas><dd><div><dl><dt><fieldset><figcaption><figure><footer><form><h1>-<h6><header><hr><li><main><nav><noscript><ol><p><pre><section><table><tfoot><ul><video>
+
+//////////Here are the inline elements in HTML://////
+<a><abbr><acronym><b><bdo><big><br><button><cite><code><dfn><em><i><img><input><kbd><label><map><object><output><q><samp><script><select><small><span><strong><sub><sup><textarea><time><tt><var>
+
+
+ html form validation
+
+<form action="/submit" method="post">
+  <label for="username">Username:</label>
+  <input type="text" id="username" name="username" required minlength="3" maxlength="15">
+  <br>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+  <br>
+
+  <label for="age">Age:</label>
+  <input type="number" id="age" name="age" min="18" max="99">
+  <br>
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" required pattern=".{6,}">
+  <br>
+
+  <button type="submit">Submit</button>
+</form>
+
+
+<input type="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+<!-- At least one digit, one lowercase, one uppercase, min 8 chars -->
